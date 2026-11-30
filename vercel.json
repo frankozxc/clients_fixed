@@ -1,0 +1,4 @@
+{
+  "functions": { "api/clients.js": { "maxDuration": 60 } },
+  "rewrites": [{ "source": "/", "destination": "/api/clients" }]
+}
